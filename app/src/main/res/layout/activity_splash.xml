@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:background="#1E2A1F"
+    android:gravity="center"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <TextView
+        android:layout_width = "wrap_content"
+        android:layout_height = "wrap_content"
+        android:layout_marginTop = "24sp"
+        android:text = "Campsite Commander"
+        android:textColor = "#F5E6D3"
+        android:textSize = "28sp"
+        android:textStyle = "bold"></TextView>
+</LinearLayout>
